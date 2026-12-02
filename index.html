@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JUBAH Style of Ummah | Jubah Muslim Premium</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1a2e1a;
+      --primary-dark: #0f1a0f;
+      --accent: #2d4a2d;
+      --cream: #f8f5f0;
+      --beige: #f0e9df;
+      --gold: #c9a86c;
+      --text-dark: #2c2c2c;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px; /* supaya judul section tidak tertutup navbar sticky */
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background-color: #fff;
+    }
+
+    section, .features-bar { overflow-x: clip; } /* cegah scroll horizontal akibat animasi AOS */
+
+    h1, h2, h3, h4, .brand-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* ===== TOP BAR ===== */
+    .top-bar {
+      background-color: var(--primary);
+      color: #fff;
+      font-size: 0.8rem;
+      padding: 8px 0;
+    }
+    .top-bar a { color: #fff; text-decoration: none; }
+    .top-bar a:hover { color: var(--gold); }
+
+    /* ===== NAVBAR ===== */
+    .navbar-custom {
+      background-color: #fff;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+      padding: 12px 0;
+    }
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--primary) !important;
+      letter-spacing: 1px;
+    }
+    .navbar-brand span {
+      display: block;
+      font-size: 0.55rem;
+      letter-spacing: 3px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      margin-top: -4px;
+    }
+    .nav-link {
+      color: var(--text-dark) !important;
+      font-weight: 500;
+      font-size: 0.9rem;
+      padding: 8px 14px !important;
+      position: relative;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary) !important;
+    }
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 14px;
+      right: 14px;
+      height: 2px;
+      background: var(--primary);
+    }
+    .btn-cart {
+      position: relative;
+    }
+    .cart-badge {
+      position: absolute;
+      top: -6px;
+      right: -8px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.65rem;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ===== HERO FULL IMAGE + PARALLAX ===== */
+    .hero-section { position: relative; background: var(--primary-dark); }
+    .hero-slide { position: relative; overflow: hidden; }
+    /* Gambar hero (parallax): ganti URL di atribut style="background-image:url('...')" pada HTML */
+    .hero-bg {
+      position: absolute;
+      top: -15%;
+      left: 0;
+      width: 100%;
+      height: 130%;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      will-change: transform;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(15,26,15,0.88) 0%, rgba(15,26,15,0.55) 55%, rgba(15,26,15,0.25) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      min-height: 88vh;
+      padding: 90px 0;
+      display: flex;
+      align-items: center;
+    }
+    .hero-content h1 {
+      font-size: 3.4rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #fff;
+    }
+    .hero-content .subtitle {
+      letter-spacing: 3px;
+      font-size: 0.85rem;
+      color: var(--gold);
+      font-weight: 500;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .hero-content .hero-text {
+      color: rgba(255,255,255,0.82);
+      max-width: 460px;
+    }
+    .feature-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 2rem;
+    }
+    .feature-pill {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.28);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: #fff;
+      border-radius: 50px;
+      padding: 10px 18px;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .feature-pill i { color: var(--gold); }
+    .hero-section .btn-primary-custom { background: var(--gold); border-color: var(--gold); color: var(--primary-dark); }
+    .hero-section .btn-primary-custom:hover { background: #fff; border-color: #fff; }
+    .hero-section .carousel-control-prev,
+    .hero-section .carousel-control-next { z-index: 3; width: 7%; }
+    .hero-section .carousel-indicators { z-index: 3; margin-bottom: 1.5rem; }
+    .hero-section .carousel-indicators [data-bs-target] {
+      width: 28px; height: 3px; border: 0; background-color: #fff;
+    }
+
+    /* Animasi teks hero tiap ganti slide */
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .carousel-item.active .hero-anim { animation: heroFadeUp 0.9s ease both; }
+    .carousel-item.active .hero-anim.d1 { animation-delay: 0.10s; }
+    .carousel-item.active .hero-anim.d2 { animation-delay: 0.25s; }
+    .carousel-item.active .hero-anim.d3 { animation-delay: 0.40s; }
+    .carousel-item.active .hero-anim.d4 { animation-delay: 0.55s; }
+    .carousel-item.active .hero-anim.d5 { animation-delay: 0.70s; }
+
+    /* ===== PARALLAX BAND ===== */
+    .parallax-band {
+      position: relative;
+      padding: 130px 0;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #fff;
+    }
+    .parallax-band::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(15,26,15,0.68);
+    }
+    .parallax-band .container { position: relative; z-index: 1; }
+    .parallax-band h2 { font-size: 2.6rem; font-weight: 700; }
+    .parallax-band .band-sub { color: var(--gold); letter-spacing: 3px; text-transform: uppercase; font-size: 0.85rem; }
+    .parallax-band .btn-light { color: var(--primary); font-weight: 500; padding: 12px 28px; }
+
+    /* ===== SECTION COMMON ===== */
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+    .section-subtitle {
+      color: #777;
+      max-width: 560px;
+      margin: 0 auto 2.5rem;
+    }
+    .btn-primary-custom {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: all 0.25s;
+    }
+    .btn-primary-custom:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-outline-custom {
+      border: 1.5px solid var(--primary);
+      color: var(--primary);
+      padding: 10px 24px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+    .btn-outline-custom:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* ===== ABOUT ===== */
+    .about-section {
+      background: var(--cream);
+      padding: 80px 0;
+    }
+    .about-img {
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+    .stat-box {
+      text-align: center;
+      padding: 20px;
+    }
+    .stat-box .number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* ===== PRODUCTS ===== */
+    .product-card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: all 0.3s;
+      background: #fff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    }
+    /* Foto produk portrait 3:4 supaya jubah terlihat utuh (atas sampai bawah).
+       Jika ingin 100% tidak terpotong, ganti object-fit: cover menjadi contain. */
+    .product-card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center top;
+      background: var(--beige);
+      transition: transform 0.5s;
+    }
+    .product-card:hover img { transform: scale(1.04); }
+    .modal-product-img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .product-card .card-body {
+      padding: 1.25rem;
+    }
+    .product-price {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    .badge-sale {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #c0392b;
+      color: #fff;
+      font-size: 0.7rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+
+    /* ===== GALLERY ===== */
+    .gallery-item {
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 3 / 4;
+      background: var(--beige);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform 0.4s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(26,46,26,0.5);
+      opacity: 0;
+      transition: opacity 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 500;
+    }
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    /* ===== FAQ ===== */
+    .accordion-button {
+      font-weight: 500;
+      color: var(--primary);
+    }
+    .accordion-button:not(.collapsed) {
+      background-color: var(--cream);
+      color: var(--primary);
+      box-shadow: none;
+    }
+    .accordion-button:focus {
+      box-shadow: none;
+      border-color: #ddd;
+    }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonial-card {
+      border: none;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      padding: 1.75rem;
+      height: 100%;
+    }
+    .testimonial-card .stars {
+      color: var(--gold);
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+    }
+    .testimonial-card .quote {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+    }
+    .testimonial-user img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-section {
+      background: var(--cream);
+    }
+    .contact-info-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 1.25rem;
+    }
+    .contact-info-item i {
+      width: 40px;
+      height: 40px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .map-container {
+      border-radius: 12px;
+      overflow: hidden;
+      height: 320px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background-color: var(--primary-dark);
+      color: #ccc;
+      padding-top: 60px;
+    }
+    .footer h5 {
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.5px;
+    }
+    .footer a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 0.875rem;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .footer a:hover { color: var(--gold); }
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: #fff;
+      font-weight: 700;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 20px 0;
+      margin-top: 40px;
+      font-size: 0.85rem;
+    }
+    .payment-icons img {
+      height: 24px;
+      margin-right: 8px;
+      opacity: 0.8;
+    }
+    .social-icons a {
+      display: inline-flex;
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 50%;
+      align-items: center;
+      justify-content: center;
+      margin-right: 8px;
+      color: #ccc;
+      transition: all 0.25s;
+    }
+    .social-icons a:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #fff;
+    }
+
+    /* ===== FEATURES BAR ===== */
+    .features-bar {
+      background: var(--primary);
+      color: #fff;
+      padding: 18px 0;
+    }
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+    .feature-item i { font-size: 1.3rem; color: var(--gold); }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+      .hero-content h1 { font-size: 2.3rem; }
+      .hero-inner { min-height: 80vh; padding: 70px 0 90px; }
+      .hero-overlay { background: rgba(15,26,15,0.68); }
+      .parallax-band { background-attachment: scroll; padding: 90px 0; }
+      .parallax-band h2 { font-size: 2rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .carousel-item.active .hero-anim { animation: none; }
+      .parallax-band { background-attachment: scroll; }
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -40%" tabindex="0">
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <i class="bi bi-truck"></i> Gratis Ongkir Seluruh Indonesia untuk semua pesanan di atas Rp 300.000
+      </div>
+      <div class="d-none d-md-flex gap-4">
+        <a href="#"><i class="bi bi-question-circle"></i> Bantuan</a>
+        <a href="#"><i class="bi bi-box-seam"></i> Lacak Pesanan</a>
+        <a href="#"><i class="bi bi-globe"></i> IDR ▾</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="bi bi-diamond-half me-1"></i>JUBAH
+        <span>STYLE OF UMMAH</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="#" class="text-dark"><i class="bi bi-search fs-5"></i></a>
+          <a href="#" class="text-dark"><i class="bi bi-person fs-5"></i></a>
+          <a href="#" class="text-dark btn-cart position-relative">
+            <i class="bi bi-bag fs-5"></i>
+            <span class="cart-badge">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO FULL IMAGE (Carousel + Parallax) ========== -->
+  <!-- Ganti gambar hero: ubah URL pada style="background-image:url('...')" di tiap .hero-bg -->
+  <section id="home" class="hero-section">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      </div>
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active hero-slide">
+          <div class="hero-bg" role="img" aria-label="Jubah Muslim"
+               style="background-image:url('hero.png');"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-inner">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-7 hero-content">
+                  <p class="subtitle hero-anim d1">Elegan dalam Ibadah</p>
+                  <h1 class="hero-anim d2">Jubah Muslim<br>Nyaman, Elegan,<br>Untuk Setiap Momen</h1>
+                  <p class="hero-text mt-3 mb-4 hero-anim d3">
+                    Koleksi jubah premium dengan desain modern, bahan berkualitas, dan nyaman dipakai sepanjang hari.
+                  </p>
+                  <a href="#produk" class="btn btn-primary-custom hero-anim d4">
+                    Belanja Sekarang <i class="bi bi-arrow-right ms-1"></i>
+                  </a>
+                  <div class="feature-pills hero-anim d5">
+                    <div class="feature-pill"><i class="bi bi-leaf"></i> Bahan Premium Nyaman & Adem</div>
+                    <div class="feature-pill"><i class="bi bi-award"></i> Kualitas Terbaik Tahan Lama</div>
+                    <div class="feature-pill"><i class="bi bi-shirt"></i> Desain Modern Elegan & Syar'i</div>
+                    <div class="feature-pill"><i class="bi bi-box-seam"></i> Pengiriman Cepat Seluruh Indonesia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item hero-slide">
+          <div class="hero-bg" role="img" aria-label="Jubah Premium"
+               style="background-image:url('hero2.png');"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-inner">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-7 hero-content">
+                  <p class="subtitle hero-anim d1">Koleksi Terbaru 2026</p>
+                  <h1 class="hero-anim d2">Jubah Elegan<br>Untuk Setiap<br>Kesempatan</h1>
+                  <p class="hero-text mt-3 mb-4 hero-anim d3">
+                    Desain modern, bahan berkualitas, nyaman dipakai sepanjang hari. Cocok untuk ibadah maupun acara formal.
+                  </p>
+                  <a href="#produk" class="btn btn-primary-custom hero-anim d4">
+                    Lihat Koleksi <i class="bi bi-arrow-right ms-1"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Sebelumnya</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Berikutnya</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES BAR ========== -->
+  <div class="features-bar">
+    <div class="container">
+      <div class="row text-center text-md-start g-3">
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-item justify-content-center justify-content-md-start">
+            <i class="bi bi-box-seam"></i>
+            <div><strong>Gratis Ongkir</strong><br><small>Min. belanja Rp 300.000</small></div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-item justify-content-center justify-content-md-start">
+            <i class="bi bi-award"></i>
+            <div><strong>Kualitas Terbaik</strong><br><small>Bahan pilihan & nyaman</small></div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-item justify-content-center justify-content-md-start">
+            <i class="bi bi-shield-check"></i>
+            <div><strong>Garansi 14 Hari</strong><br><small>Uang kembali jika tidak sesuai</small></div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-item justify-content-center justify-content-md-start">
+            <i class="bi bi-headset"></i>
+            <div><strong>Customer Service</strong><br><small>Siap membantu setiap saat</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT US ========== -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <img src="about.png" 
+               alt="Tentang JUBAH" class="img-fluid about-img">
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <p class="text-uppercase text-muted small mb-2" style="letter-spacing:2px;">Tentang Kami</p>
+          <h2 class="section-title">Lebih dari Sekadar Pakaian,<br>Ini adalah Identitas</h2>
+          <p class="text-muted mb-4">
+            JUBAH Style of Ummah adalah brand fashion muslim yang menghadirkan jubah, gamis, dan pakaian muslim pria berkualitas dengan desain elegan, nyaman dipakai, dan sesuai syariat. Kami percaya bahwa setiap muslim berhak tampil berkelas dalam setiap langkah.
+          </p>
+          <p class="text-muted mb-4">
+            Sejak didirikan, kami berkomitmen menghadirkan produk dengan bahan premium, jahitan rapi, dan model yang modern namun tetap menawan. Ribuan pelanggan di seluruh Indonesia telah mempercayai kami.
+          </p>
+          <div class="row g-3 mb-4">
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+              <div class="stat-box">
+                <div class="number">10K+</div>
+                <small class="text-muted">Pelanggan</small>
+              </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+              <div class="stat-box">
+                <div class="number">50K+</div>
+                <small class="text-muted">Pesanan</small>
+              </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+              <div class="stat-box">
+                <div class="number">4.8</div>
+                <small class="text-muted">Rating</small>
+              </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+              <div class="stat-box">
+                <div class="number">5+</div>
+                <small class="text-muted">Tahun</small>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary-custom">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUK / MENU ========== -->
+  <section id="produk" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="text-uppercase text-muted small mb-2" style="letter-spacing:2px;">Koleksi Kami</p>
+        <h2 class="section-title">Produk Pilihan</h2>
+        <p class="section-subtitle">Temukan jubah dan gamis premium yang dirancang khusus untuk kenyamanan dan keanggunan sehari-hari.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="card product-card h-100 position-relative">
+            <span class="badge-sale">Sale</span>
+            <img src="hitam.png" alt="Jubah Lengan Panjang">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Jubah Lengan Panjang</h6>
+              <p class="text-muted small mb-2">Warna Hitam Elegan</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 289.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card product-card h-100">
+            <img src="putih.jpg" alt="Jubah Lengan Pendek">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Jubah Putih Premium</h6>
+              <p class="text-muted small mb-2">Warna Putih</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 259.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card product-card h-100">
+            <img src="krem.png" alt="Gamis Pria">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Gamis Pria Formal</h6>
+              <p class="text-muted small mb-2">Warna Krem</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 319.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card product-card h-100">
+            <img src="abu.png" alt="Jubah Anak">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Jubah Abu Stylish</h6>
+              <p class="text-muted small mb-2">Warna Abu Muda</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 189.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 5 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="card product-card h-100">
+            <img src="navy.png" alt="Jubah Kerah Shanghai">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Jubah Kerah Shanghai</h6>
+              <p class="text-muted small mb-2">Warna Navy</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 299.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 6 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card product-card h-100">
+            <img src="brown.png" alt="Gamis Casual">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Gamis Casual</h6>
+              <p class="text-muted small mb-2">Warna Dark Brown</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 275.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 7 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card product-card h-100">
+            <img src="thobe.png" alt="Jubah Premium">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Jubah Lengan Pendek Premium</h6>
+              <p class="text-muted small mb-2">Warna Navy Tua</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 349.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 8 -->
+        <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card product-card h-100">
+            <img src="sajadah.png" alt="Aksesoris">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Set Aksesoris</h6>
+              <p class="text-muted small mb-2">Peci Sarung Sajadah</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 129.000</span>
+                <button class="btn btn-sm btn-outline-custom" data-bs-toggle="modal" data-bs-target="#productModal">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-outline-custom">Lihat Semua Koleksi <i class="bi bi-arrow-right ms-1"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PARALLAX BAND ========== -->
+  <!-- Ganti gambar: ubah URL background-image di bawah -->
+  <section class="parallax-band" style="background-image:url('about.png');">
+    <div class="container text-center" data-aos="zoom-in">
+      <p class="band-sub mb-2">Tampil Berkelas</p>
+      <h2 class="brand-font mb-3">Dalam Setiap Langkah,<br>Bersama JUBAH</h2>
+      <p class="mb-4 mx-auto" style="max-width:520px; color:rgba(255,255,255,0.85);">
+        Jubah premium dengan potongan rapi dan bahan adem, siap menemani ibadah hingga acara formal Anda.
+      </p>
+      <a href="#produk" class="btn btn-light">Lihat Koleksi <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="text-uppercase text-muted small mb-2" style="letter-spacing:2px;">Galeri</p>
+        <h2 class="section-title">Momen Bersama JUBAH</h2>
+        <p class="section-subtitle">Lihat bagaimana pelanggan kami tampil percaya diri dengan koleksi kami.</p>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+          <div class="gallery-item">
+            <img src="orang.jpg" alt="Gallery 1">
+            <div class="gallery-overlay">Jubah Hitam</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="gallery-item">
+            <img src="orang2.jpg" alt="Gallery 2">
+            <div class="gallery-overlay">Gamis </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="gallery-item">
+            <img src="orang3.jpg" alt="Gallery 3">
+            <div class="gallery-overlay">Formal Look</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="gallery-item">
+            <img src="orang4.jpg" alt="Gallery 4">
+            <div class="gallery-overlay">Casual Style</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+          <div class="gallery-item">
+            <img src="orang5.jpg" alt="Gallery 5">
+            <div class="gallery-overlay">Premium Series</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="gallery-item">
+            <img src="orang6.jpg" alt="Gallery 6">
+            <div class="gallery-overlay">Daily Wear</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="gallery-item">
+            <img src="orang7.jpg" alt="Gallery 7">
+            <div class="gallery-overlay">Elegan</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="gallery-item">
+            <img src="orang8.jpg" alt="Gallery 8">
+            <div class="gallery-overlay">Jubah Krem</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ (Accordion) ========== -->
+  <section id="faq" class="py-5">
+    <div class="container py-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="text-center mb-5" data-aos="fade-up">
+            <p class="text-uppercase text-muted small mb-2" style="letter-spacing:2px;">FAQ</p>
+            <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            <p class="section-subtitle">Temukan jawaban untuk pertanyaan umum seputar produk dan layanan kami.</p>
+          </div>
+
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item border-0 mb-3 shadow-sm rounded" data-aos="fade-up" data-aos-delay="0">
+              <h2 class="accordion-header">
+                <button class="accordion-button rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  Bagaimana cara memesan produk JUBAH?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Anda dapat memesan langsung melalui website ini. Pilih produk, masukkan ke keranjang, lalu selesaikan pembayaran. Tim kami akan segera memproses pesanan Anda.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 shadow-sm rounded" data-aos="fade-up" data-aos-delay="80">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Berapa lama waktu pengiriman?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Pengiriman biasanya memakan waktu 2–5 hari kerja untuk wilayah Jawa, dan 4–8 hari kerja untuk luar Jawa. Kami menggunakan jasa ekspedisi terpercaya.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 shadow-sm rounded" data-aos="fade-up" data-aos-delay="160">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  Apakah ada garansi produk?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Ya, kami memberikan garansi 14 hari. Jika produk tidak sesuai atau terdapat cacat produksi, Anda dapat mengembalikan produk dan kami akan mengembalikan uang Anda.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 shadow-sm rounded" data-aos="fade-up" data-aos-delay="240">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Bagaimana cara memilih ukuran yang tepat?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Setiap halaman produk dilengkapi dengan size chart. Anda juga dapat menghubungi customer service kami melalui WhatsApp untuk konsultasi ukuran secara langsung.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-3 shadow-sm rounded" data-aos="fade-up" data-aos-delay="320">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  Apakah tersedia gratis ongkir?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Ya! Kami memberikan gratis ongkir ke seluruh Indonesia untuk setiap pesanan dengan minimal belanja Rp 300.000.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONI ========== -->
+  <section id="testimoni" class="py-5" style="background: var(--cream);">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="text-uppercase text-muted small mb-2" style="letter-spacing:2px;">Testimoni</p>
+        <h2 class="section-title">Kepercayaan Anda,<br>Motivasi Kami</h2>
+        <p class="section-subtitle">Kepuasan Anda adalah prioritas kami. Lihat apa yang dikatakan pelanggan setia JUBAH tentang produk dan layanan kami.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Bahannya premium, jatuh, dan sangat nyaman dipakai sehari. Jahitannya rapi, sesuai dengan ekspektasi. Sangat recommended!"</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmad">
+              <div>
+                <strong class="d-block" style="font-size:0.9rem;">Ahmad Fauzan</strong>
+                <small class="text-muted">Jakarta</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Pengiriman cepat dan kemasannya rapi. Jubahnya pas di badan dan warnanya elegan. InsyaAllah bakal belanja lagi."</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Rizky">
+              <div>
+                <strong class="d-block" style="font-size:0.9rem;">Rizky Maulana</strong>
+                <small class="text-muted">Bandung</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Suka banget dengan modelnya yang simple tapi tetap modern. Cocok untuk acara formal maupun harian. Barakallah JUBAH!"</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Fahmi">
+              <div>
+                <strong class="d-block" style="font-size:0.9rem;">Fahmi Hakim</strong>
+                <small class="text-muted">Yogyakarta</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Kualitas terbaik dengan harga terjangkau. Pelayanan admin juga ramah dan responsif. Puas belanja di sini!"</p>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Dimas">
+              <div>
+                <strong class="d-block" style="font-size:0.9rem;">Dimas Syahputra</strong>
+                <small class="text-muted">Surabaya</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="row text-center mt-5 g-4">
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="stat-box">
+            <div class="number">10.000+</div>
+            <small class="text-muted">Pelanggan Puas</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-box">
+            <div class="number">50.000+</div>
+            <small class="text-muted">Pesanan Terkirim</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-box">
+            <div class="number">4.8/5</div>
+            <small class="text-muted">Rating Pelanggan</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-box">
+            <div class="number">5+ Tahun</div>
+            <small class="text-muted">Berkhidmat untuk Anda</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="#produk" class="btn btn-primary-custom">Belanja Sekarang <i class="bi bi-arrow-right ms-1"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT US ========== -->
+  <section id="contact" class="contact-section py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="text-uppercase text-muted small mb-2" style="letter-spacing:2px;">Hubungi Kami</p>
+        <h2 class="section-title">Kami Siap Membantu Anda</h2>
+        <p class="section-subtitle">Jangan ragu untuk menghubungi kami melalui informasi di bawah ini atau kirimkan pesan Anda.</p>
+      </div>
+
+      <div class="row g-4 mb-5">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="d-flex align-items-start gap-3 p-3 bg-white rounded shadow-sm h-100">
+            <i class="bi bi-headset fs-3 text-success"></i>
+            <div>
+              <h6 class="mb-1">Layanan Responsif</h6>
+              <p class="text-muted small mb-0">Kami siap membantu setiap saat</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="d-flex align-items-start gap-3 p-3 bg-white rounded shadow-sm h-100">
+            <i class="bi bi-chat-dots fs-3 text-success"></i>
+            <div>
+              <h6 class="mb-1">Fast Response</h6>
+              <p class="text-muted small mb-0">Respon cepat di hari kerja</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="d-flex align-items-start gap-3 p-3 bg-white rounded shadow-sm h-100">
+            <i class="bi bi-shield-check fs-3 text-success"></i>
+            <div>
+              <h6 class="mb-1">Privasi Terjaga</h6>
+              <p class="text-muted small mb-0">Data Anda aman bersama kami</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Contact Info -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h5 class="mb-4">Informasi Kontak</h5>
+            <div class="contact-info-item">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <strong>Alamat</strong>
+                <p class="text-muted small mb-0">Jl. Cendrawasih No.45, Depok, Jawa Barat 16424, Indonesia</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-telephone"></i>
+              <div>
+                <strong>Telepon / WhatsApp</strong>
+                <p class="text-muted small mb-0">+62 812-3456-7890</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <p class="text-muted small mb-0">halo@jubah.com</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-clock"></i>
+              <div>
+                <strong>Jam Operasional</strong>
+                <p class="text-muted small mb-0">Senin – Sabtu : 08.00 – 20.00 WIB<br>Minggu & Hari Libur : 09.00 – 17.00 WIB</p>
+              </div>
+            </div>
+            <div class="mt-3">
+              <strong class="d-block mb-2">Ikuti Kami</strong>
+              <div class="d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-dark rounded-circle"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-dark rounded-circle"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-dark rounded-circle"><i class="bi bi-tiktok"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-dark rounded-circle"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="btn btn-sm btn-outline-dark rounded-circle"><i class="bi bi-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h5 class="mb-4">Kirim Pesan</h5>
+            <form>
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+              </div>
+              <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Email" required>
+              </div>
+              <div class="mb-3">
+                <input type="tel" class="form-control" placeholder="No. WhatsApp">
+              </div>
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Subjek">
+              </div>
+              <div class="mb-3">
+                <textarea class="form-control" rows="4" placeholder="Pesan Anda" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary-custom w-100">
+                Kirim Pesan <i class="bi bi-send ms-1"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="bg-white p-4 rounded shadow-sm h-100">
+            <h5 class="mb-4">Lokasi Kami</h5>
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.0!2d106.8!3d-6.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMjQnMDAuMCJTIDEwNsKwNDgnMDAuMCJF!5e0!3m2!1sid!2sid!4v1620000000000!5m2!1sid!2sid"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Lokasi JUBAH Style of Ummah">
+              </iframe>
+            </div>
+            <p class="small text-muted mt-3 mb-0">
+              <i class="bi bi-geo-alt-fill text-success"></i>
+              Jl. Cendrawasih No.45, Depok, Jawa Barat 16424
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-brand mb-3">
+            <i class="bi bi-diamond-half me-1"></i>JUBAH
+          </div>
+          <p class="small" style="line-height:1.7;">
+            Jubah adalah brand fashion muslim yang menghadirkan jubah, gamis, dan pakaian muslim pria berkualitas dengan desain elegan, nyaman dipakai, dan sesuai syariat.
+          </p>
+          <p class="small text-white-50 mb-3">Tampil berkelas dalam setiap langkah.</p>
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-tiktok"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>KOLEKSI</h5>
+          <a href="#">Semua Koleksi</a>
+          <a href="#">Jubah Pria</a>
+          <a href="#">Gamis Pria</a>
+          <a href="#">Jubah Anak</a>
+          <a href="#">Gamis Anak</a>
+          <a href="#">Aksesoris</a>
+          <a href="#">Paket Hemat</a>
+          <a href="#">Sale</a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>INFORMASI</h5>
+          <a href="#about">Tentang Kami</a>
+          <a href="#">Cara Belanja</a>
+          <a href="#">Pembayaran</a>
+          <a href="#">Pengiriman</a>
+          <a href="#">Retur & Penukaran</a>
+          <a href="#faq">FAQ</a>
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat & Ketentuan</a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h5>BANTUAN</h5>
+          <a href="#">Lacak Pesanan</a>
+          <a href="#">Size Guide</a>
+          <a href="#">Perawatan Produk</a>
+          <a href="#contact">Hubungi Kami</a>
+          <a href="#">Sitemap</a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h5>NEWSLETTER</h5>
+          <p class="small mb-3">Daftarkan email Anda untuk mendapatkan info terbaru, promo eksklusif, dan koleksi terbaru dari JUBAH.</p>
+          <div class="input-group mb-3">
+            <input type="email" class="form-control" placeholder="Masukkan email Anda">
+            <button class="btn btn-primary-custom" type="button"><i class="bi bi-arrow-right"></i></button>
+          </div>
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="promoCheck">
+            <label class="form-check-label small" for="promoCheck">Saya setuju menerima email promo dari JUBAH</label>
+          </div>
+          <h5 class="mt-4">HUBUNGI KAMI</h5>
+          <p class="small mb-1"><i class="bi bi-geo-alt me-2"></i>Jl. Cendrawasih No.45, Depok, Jawa Barat 16424</p>
+          <p class="small mb-1"><i class="bi bi-telephone me-2"></i>+62 812-3456-7890</p>
+          <p class="small mb-1"><i class="bi bi-envelope me-2"></i>halo@jubah.com</p>
+          <p class="small"><i class="bi bi-clock me-2"></i>Senin – Sabtu: 08.00 – 20.00 WIB</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+            © 2024 JUBAH. All Rights Reserved.
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <span class="me-2 small">Metode Pembayaran:</span>
+            <span class="badge bg-light text-dark me-1">BCA</span>
+            <span class="badge bg-light text-dark me-1">Mandiri</span>
+            <span class="badge bg-light text-dark me-1">BRI</span>
+            <span class="badge bg-light text-dark me-1">BNI</span>
+            <span class="badge bg-light text-dark me-1">Visa</span>
+            <span class="badge bg-light text-dark me-1">Mastercard</span>
+            <span class="badge bg-light text-dark">QRIS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== PRODUCT MODAL ========== -->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0">
+        <div class="modal-header border-0">
+          <h5 class="modal-title brand-font">Detail Produk</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&h=600&fit=crop" 
+                   class="modal-product-img rounded" alt="Product">
+            </div>
+            <div class="col-md-6">
+              <h4 class="brand-font">Jubah Lengan Panjang</h4>
+              <p class="text-muted">Warna Abu Elegan</p>
+              <h5 class="text-success mb-3">Rp 289.000</h5>
+              <p class="small text-muted mb-3">
+                Jubah premium dengan bahan adem dan nyaman. Desain modern dengan potongan yang rapi, cocok untuk ibadah maupun acara formal.
+              </p>
+              <div class="mb-3">
+                <label class="form-label small fw-semibold">Ukuran</label>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-outline-dark btn-sm">S</button>
+                  <button class="btn btn-outline-dark btn-sm active">M</button>
+                  <button class="btn btn-outline-dark btn-sm">L</button>
+                  <button class="btn btn-outline-dark btn-sm">XL</button>
+                  <button class="btn btn-outline-dark btn-sm">XXL</button>
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="form-label small fw-semibold">Jumlah</label>
+                <input type="number" class="form-control w-25" value="1" min="1">
+              </div>
+              <button class="btn btn-primary-custom w-100 mb-2">
+                <i class="bi bi-bag-plus me-1"></i> Tambah ke Keranjang
+              </button>
+              <button class="btn btn-outline-custom w-100">Beli Sekarang</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // ===== AOS =====
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    AOS.init({
+      duration: 800,
+      easing: 'ease-out-cubic',
+      once: true,
+      offset: 80,
+      disable: reduceMotion
+    });
+
+    // ===== PARALLAX HERO =====
+    (function () {
+      const hero = document.getElementById('home');
+      const bgs = document.querySelectorAll('.hero-bg');
+      if (!hero || reduceMotion) return;
+      let ticking = false;
+
+      function update() {
+        const y = window.scrollY;
+        const h = hero.offsetHeight;
+        if (y <= h) {
+          const shift = Math.min(y * 0.3, h * 0.15); // tidak melebihi ruang ekstra gambar
+          bgs.forEach(function (bg) { bg.style.transform = 'translate3d(0,' + shift + 'px,0)'; });
+        }
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!ticking) { requestAnimationFrame(update); ticking = true; }
+      }, { passive: true });
+      update();
+    })();
+
+    // ===== Tutup menu mobile setelah klik link =====
+    document.querySelectorAll('#mainNav .nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        const nav = document.getElementById('mainNav');
+        if (nav.classList.contains('show')) {
+          bootstrap.Collapse.getOrCreateInstance(nav).hide();
+        }
+      });
+    });
+
+    // Pastikan AOS menghitung ulang posisi setelah semua gambar termuat
+    window.addEventListener('load', function () { AOS.refresh(); });
+  </script>
+</body>
+</html>
